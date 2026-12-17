@@ -226,6 +226,13 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
 .fb{border-top:1px solid #26221d;margin-top:48px;padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:12px}
 
 /* carrusel */
+.hitos{background:var(--cream);padding:40px 0 64px}
+.hitos .wrap{display:grid;gap:28px}
+@media(min-width:820px){.hitos .wrap{grid-template-columns:1fr 1fr;gap:0}.hito+.hito{border-left:1px solid var(--line);padding-left:48px}.hito:first-child{padding-right:48px}}
+.hito{display:flex;align-items:center;gap:22px}
+.hito b{font-family:var(--display);font-size:clamp(64px,9vw,96px);font-weight:800;line-height:1;flex-shrink:0;min-width:2.6ch}
+.hito h3{font-size:clamp(20px,2.4vw,26px);color:var(--ink);margin-bottom:6px}
+.hito p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.55;max-width:380px}
 .car{background:var(--coal);padding:56px 0 64px}
 .car .sh h2{color:#f4ecdc}.car .sh p{color:#b9ab93}
 .car-box{position:relative;max-width:1100px;margin:0 auto}
@@ -391,14 +398,15 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
         <a class="btn btn-gold" href="#productos">Ver productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-line" href="#negocios">Soy un negocio</a>
       </div>
-      <div class="stats">
-        <div><b data-count="34">34</b><span>años de tradición</span></div>
-        <div><b data-count="70" data-prefix="+">+70</b><span>colaboradores</span></div>
-        <div><b data-count="90" data-prefix="+">+90</b><span>presentaciones</span></div>
-      </div>
     </div>
     <div class="badge-wrap"><span class="ring" aria-hidden="true"></span><img src="logo-badge.png" alt="Logo de La Granjita, embutidos artesanales desde 1992" width="360" height="360"></div>
   </div><div class="edge" aria-hidden="true"></div></section>
+
+  <!-- CIFRAS -->
+  <section class="hitos" data-views="inicio" aria-label="La Granjita en cifras"><div class="wrap">
+    <div class="hito rv"><b class="gold" data-count="34">34</b><div><h3>años de tradición</h3><p>Desde 1992: de la granja familiar en Mollendo a nuestra propia fábrica en Arequipa.</p></div></div>
+    <div class="hito rv"><b class="gold" data-count="90" data-prefix="+">+90</b><div><h3>presentaciones de productos</h3><p>Salchichas, chorizos, fiambres, jamones, hamburguesas y especialidades, para tu casa y para tu negocio.</p></div></div>
+  </div></section>
 
   <!-- CARRUSEL -->
   <section class="car" data-views="inicio" aria-roledescription="carrusel" aria-label="Galería de productos"><div class="wrap">
